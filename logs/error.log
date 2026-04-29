@@ -1,0 +1,12 @@
+2026-04-29 11:14:35 [ERROR]: Error: Email already in use
+Stack: Error: Email already in use
+    at UserService.createUser (C:\Users\Rajesh\demoAppp\src\services\user.service.ts:14:13)
+    at async createUser (C:\Users\Rajesh\demoAppp\src\controllers\user.controller.ts:8:18)
+2026-04-29 11:16:47 [ERROR]: Error: User not found
+Stack: Error: User not found
+    at UserService.getUserById (C:\Users\Rajesh\demoAppp\src\services\user.service.ts:27:13)
+    at async getUserById (C:\Users\Rajesh\demoAppp\src\controllers\user.controller.ts:26:18)
+2026-04-29 11:16:54 [ERROR]: Error: User not found
+Stack: Error: User not found
+    at UserService.getUserById (C:\Users\Rajesh\demoAppp\src\services\user.service.ts:27:13)
+    at async getUserById (C:\Users\Rajesh\demoAppp\src\controllers\user.controller.ts:26:18)
